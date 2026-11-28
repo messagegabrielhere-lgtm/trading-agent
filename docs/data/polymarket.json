@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-19T00:07:00Z",
-   "text": "Scanned 24 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-19T00:59:07Z",
    "text": "Scanned 24 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-11-28T16:35:20Z",
    "text": "Scanned 90 events ending within 14 days (150 price checks); 2 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-11-28T22:47:22Z",
+   "text": "Scanned 90 events ending within 14 days (150 price checks); 2 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,7 +978,7 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-11-28T16:35:20Z",
+ "updated": "2026-11-28T22:47:22Z",
  "candidates": [
   {
    "slug": "ccrc-sptfy-1-artst-us-yr-2026-drake",
