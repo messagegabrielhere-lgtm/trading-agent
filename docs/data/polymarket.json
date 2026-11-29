@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-19T00:59:07Z",
-   "text": "Scanned 24 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-19T01:49:37Z",
    "text": "Scanned 24 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-11-28T22:47:22Z",
    "text": "Scanned 90 events ending within 14 days (150 price checks); 2 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-11-29T03:26:21Z",
+   "text": "Scanned 91 events ending within 14 days (150 price checks); 2 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,18 +978,18 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-11-28T22:47:22Z",
+ "updated": "2026-11-29T03:26:21Z",
  "candidates": [
   {
-   "slug": "ccrc-sptfy-1-artst-us-yr-2026-drake",
-   "title": "Drake",
-   "event": "sptfy-1-artst-us-yr-2026",
-   "event_title": "Top Artist in the US 2026?",
+   "slug": "ccrc-sptfy-1-artst-glbl-yr-2026-badbun",
+   "title": "Bad Bunny",
+   "event": "sptfy-1-artst-glbl-yr-2026",
+   "event_title": "Top Global Artist 2026",
    "ends": "2026-12-03T04:59:00Z",
    "series": "sptfy",
-   "bid": 0.93,
-   "ask": 0.94,
-   "price": 0.93
+   "bid": 0.97,
+   "ask": 0.98,
+   "price": 0.97
   },
   {
    "slug": "rdc-usfed-fomc-2026-12-09-hike25",
