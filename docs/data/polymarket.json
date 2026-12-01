@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-19T04:49:50Z",
-   "text": "Scanned 22 events ending within 14 days (144 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-19T05:27:23Z",
    "text": "Scanned 22 events ending within 14 days (144 price checks); 3 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-11-30T13:36:17Z",
    "text": "Scanned 99 events ending within 14 days (150 price checks); 4 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-01T04:22:57Z",
+   "text": "Scanned 66 events ending within 14 days (150 price checks); 6 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,19 +978,8 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-11-30T13:36:17Z",
+ "updated": "2026-12-01T04:22:57Z",
  "candidates": [
-  {
-   "slug": "aimrc-cmpny-china-1-2026-11-30-xiaomi",
-   "title": "Xiaomi",
-   "event": "cmpny-china-1-2026-11-30",
-   "event_title": "Best Chinese AI Company end of November?",
-   "ends": "2026-12-01T04:59:00Z",
-   "series": "cmpny",
-   "bid": 0.97,
-   "ask": 0.98,
-   "price": 0.97
-  },
   {
    "slug": "ccrc-sptfy-1-artst-us-yr-2026-drake",
    "title": "Drake",
@@ -998,9 +987,42 @@
    "event_title": "Top Artist in the US 2026?",
    "ends": "2026-12-03T04:59:00Z",
    "series": "sptfy",
-   "bid": 0.93,
-   "ask": 0.94,
-   "price": 0.93
+   "bid": 0.95,
+   "ask": 0.96,
+   "price": 0.95
+  },
+  {
+   "slug": "urc-usunemp-sa-november-2026-12-04-gt3pt8pct",
+   "title": "Above 3.8%",
+   "event": "usunemp-sa-november-2026-12-04",
+   "event_title": "November Unemployment Rate",
+   "ends": "2026-12-05T04:59:00Z",
+   "series": "usunemp",
+   "bid": 0.96,
+   "ask": null,
+   "price": 0.96
+  },
+  {
+   "slug": "aimrc-company1-wk-2026-12-07-google",
+   "title": "Google",
+   "event": "company1-wk-2026-12-07",
+   "event_title": "Top AI Company this week",
+   "ends": "2026-12-07T17:00:00Z",
+   "series": "company1",
+   "bid": 0.97,
+   "ask": 0.98,
+   "price": 0.97
+  },
+  {
+   "slug": "tac-globes-nom-dir-2026-12-07-chrnol",
+   "title": "Christopher Nolan  The Odyssey",
+   "event": "globes-nom-dir-2026-12-07",
+   "event_title": "Golden Globe Nominees: Best Director",
+   "ends": "2026-12-08T04:59:00Z",
+   "series": "globes",
+   "bid": 0.96,
+   "ask": 0.99,
+   "price": 0.97
   },
   {
    "slug": "rdc-usfed-fomc-2026-12-09-hike25",
@@ -1009,9 +1031,9 @@
    "event_title": "Fed Decision in December",
    "ends": "2026-12-10T04:59:00Z",
    "series": "usfed",
-   "bid": 0.93,
-   "ask": 0.94,
-   "price": 0.93
+   "bid": 0.94,
+   "ask": 0.95,
+   "price": 0.94
   },
   {
    "slug": "ushrewc-ushr-la-05-2026-11-03-rep",
@@ -1020,9 +1042,9 @@
    "event_title": "LA-05 House Election Winner",
    "ends": "2026-12-13T04:59:00Z",
    "series": "ushr",
-   "bid": 0.96,
-   "ask": 0.99,
-   "price": 0.97
+   "bid": 0.95,
+   "ask": 0.96,
+   "price": 0.95
   }
  ],
  "exposure": {
