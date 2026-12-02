@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-19T06:20:03Z",
-   "text": "Scanned 22 events ending within 14 days (144 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-19T07:09:03Z",
    "text": "Scanned 22 events ending within 14 days (144 price checks); 3 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-01T23:18:32Z",
    "text": "Scanned 63 events ending within 14 days (150 price checks); 6 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-02T18:23:33Z",
+   "text": "Scanned 59 events ending within 14 days (150 price checks); 5 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,29 +978,18 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-01T23:18:32Z",
+ "updated": "2026-12-02T18:23:33Z",
  "candidates": [
   {
-   "slug": "ccrc-sptfy-1-artst-us-yr-2026-drake",
-   "title": "Drake",
-   "event": "sptfy-1-artst-us-yr-2026",
-   "event_title": "Top Artist in the US 2026?",
-   "ends": "2026-12-03T04:59:00Z",
-   "series": "sptfy",
-   "bid": 0.97,
-   "ask": 0.98,
-   "price": 0.97
-  },
-  {
-   "slug": "urc-usunemp-sa-november-2026-12-04-gt3pt8pct",
-   "title": "Above 3.8%",
+   "slug": "urc-usunemp-sa-november-2026-12-04-gt3pt9pct",
+   "title": "Above 3.9%",
    "event": "usunemp-sa-november-2026-12-04",
    "event_title": "November Unemployment Rate",
    "ends": "2026-12-05T04:59:00Z",
    "series": "usunemp",
-   "bid": 0.97,
-   "ask": null,
-   "price": 0.97
+   "bid": 0.91,
+   "ask": 0.94,
+   "price": 0.92
   },
   {
    "slug": "aimrc-company1-wk-2026-12-07-google",
@@ -1031,9 +1020,9 @@
    "event_title": "Fed Decision in December",
    "ends": "2026-12-10T04:59:00Z",
    "series": "usfed",
-   "bid": 0.93,
-   "ask": 0.94,
-   "price": 0.93
+   "bid": 0.94,
+   "ask": 0.95,
+   "price": 0.94
   },
   {
    "slug": "ushrewc-ushr-la-05-2026-11-03-rep",
