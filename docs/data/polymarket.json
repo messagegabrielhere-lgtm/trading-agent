@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-19T07:09:03Z",
-   "text": "Scanned 22 events ending within 14 days (144 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-19T08:02:57Z",
    "text": "Scanned 22 events ending within 14 days (144 price checks); 3 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-02T18:23:33Z",
    "text": "Scanned 59 events ending within 14 days (150 price checks); 5 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-03T20:08:35Z",
+   "text": "Scanned 61 events ending within 14 days (150 price checks); 5 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,7 +978,7 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-02T18:23:33Z",
+ "updated": "2026-12-03T20:08:35Z",
  "candidates": [
   {
    "slug": "urc-usunemp-sa-november-2026-12-04-gt3pt9pct",
@@ -987,7 +987,7 @@
    "event_title": "November Unemployment Rate",
    "ends": "2026-12-05T04:59:00Z",
    "series": "usunemp",
-   "bid": 0.91,
+   "bid": 0.92,
    "ask": 0.94,
    "price": 0.92
   },
@@ -1009,9 +1009,9 @@
    "event_title": "Golden Globe Nominees: Best Director",
    "ends": "2026-12-08T04:59:00Z",
    "series": "globes",
-   "bid": 0.93,
+   "bid": 0.95,
    "ask": 0.99,
-   "price": 0.94
+   "price": 0.96
   },
   {
    "slug": "rdc-usfed-fomc-2026-12-09-hike25",
@@ -1032,7 +1032,7 @@
    "ends": "2026-12-13T04:59:00Z",
    "series": "ushr",
    "bid": 0.96,
-   "ask": 0.98,
+   "ask": 0.99,
    "price": 0.97
   }
  ],
