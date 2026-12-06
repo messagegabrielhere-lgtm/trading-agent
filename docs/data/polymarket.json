@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-19T12:21:48Z",
-   "text": "Scanned 22 events ending within 14 days (144 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-19T13:33:49Z",
    "text": "Scanned 22 events ending within 14 days (144 price checks); 3 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-05T19:08:11Z",
    "text": "Scanned 61 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-06T01:06:35Z",
+   "text": "Scanned 61 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,7 +978,7 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-05T19:08:11Z",
+ "updated": "2026-12-06T01:06:35Z",
  "candidates": [
   {
    "slug": "tac-globes-nom-dir-2026-12-07-chrnol",
@@ -1009,7 +1009,7 @@
    "event_title": "LA-06 House Election Winner",
    "ends": "2026-12-13T04:59:00Z",
    "series": "ushr",
-   "bid": 0.95,
+   "bid": 0.96,
    "ask": 0.97,
    "price": 0.96
   }
