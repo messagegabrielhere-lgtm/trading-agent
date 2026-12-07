@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-19T16:19:12Z",
-   "text": "Scanned 18 events ending within 14 days (117 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-19T17:17:37Z",
    "text": "Scanned 19 events ending within 14 days (119 price checks); 3 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-07T00:19:18Z",
    "text": "Scanned 74 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-07T08:16:26Z",
+   "text": "Scanned 74 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,17 +978,17 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-07T00:19:18Z",
+ "updated": "2026-12-07T08:16:26Z",
  "candidates": [
   {
-   "slug": "tac-globes-nom-dir-2026-12-07-chrnol",
-   "title": "Christopher Nolan  The Odyssey",
-   "event": "globes-nom-dir-2026-12-07",
-   "event_title": "Golden Globe Nominees: Best Director",
+   "slug": "tac-globes-nom-picdra-2026-12-07-labol",
+   "title": "La Bola Negra",
+   "event": "globes-nom-picdra-2026-12-07",
+   "event_title": "Golden Globe Nominees: Best Motion Picture  Drama",
    "ends": "2026-12-08T04:59:00Z",
    "series": "globes",
-   "bid": 0.97,
-   "ask": null,
+   "bid": 0.96,
+   "ask": 0.99,
    "price": 0.97
   },
   {
@@ -998,19 +998,19 @@
    "event_title": "Fed Decision in December",
    "ends": "2026-12-10T04:59:00Z",
    "series": "usfed",
-   "bid": 0.96,
-   "ask": 0.97,
-   "price": 0.96
+   "bid": 0.97,
+   "ask": 0.98,
+   "price": 0.97
   },
   {
-   "slug": "ushrewc-ushr-la-06-2026-11-03-rep",
+   "slug": "ushrewc-ushr-la-05-2026-11-03-rep",
    "title": "Republican Party",
-   "event": "ushr-la-06-2026-11-03",
-   "event_title": "LA-06 House Election Winner",
+   "event": "ushr-la-05-2026-11-03",
+   "event_title": "LA-05 House Election Winner",
    "ends": "2026-12-13T04:59:00Z",
    "series": "ushr",
    "bid": 0.97,
-   "ask": 0.98,
+   "ask": null,
    "price": 0.97
   }
  ],
