@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-19T17:17:37Z",
-   "text": "Scanned 19 events ending within 14 days (119 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-19T17:49:58Z",
    "text": "Scanned 19 events ending within 14 days (119 price checks); 3 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-07T08:16:26Z",
    "text": "Scanned 74 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-07T21:58:48Z",
+   "text": "Scanned 45 events ending within 14 days (150 price checks); 6 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,19 +978,8 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-07T08:16:26Z",
+ "updated": "2026-12-07T21:58:48Z",
  "candidates": [
-  {
-   "slug": "tac-globes-nom-picdra-2026-12-07-labol",
-   "title": "La Bola Negra",
-   "event": "globes-nom-picdra-2026-12-07",
-   "event_title": "Golden Globe Nominees: Best Motion Picture  Drama",
-   "ends": "2026-12-08T04:59:00Z",
-   "series": "globes",
-   "bid": 0.96,
-   "ask": 0.99,
-   "price": 0.97
-  },
   {
    "slug": "rdc-usfed-fomc-2026-12-09-hike25",
    "title": "25 bps Increase",
@@ -1003,14 +992,58 @@
    "price": 0.97
   },
   {
-   "slug": "ushrewc-ushr-la-05-2026-11-03-rep",
+   "slug": "tac-tga-goty-2026-12-10-gta6",
+   "title": "Grand Theft Auto VI",
+   "event": "tga-goty-2026-12-10",
+   "event_title": "The Game Awards Winner: Game of the Year",
+   "ends": "2026-12-11T04:59:00Z",
+   "series": "tga",
+   "bid": 0.94,
+   "ask": 0.95,
+   "price": 0.94
+  },
+  {
+   "slug": "cpic-uscpicore-nov-mom-2026-12-10-gtneg0pt1pct",
+   "title": "Above -0.1%",
+   "event": "uscpicore-nov-mom-2026-12-10",
+   "event_title": "Core CPI MoM in November",
+   "ends": "2026-12-11T04:59:00Z",
+   "series": "uscpicore",
+   "bid": 0.97,
+   "ask": 0.98,
+   "price": 0.97
+  },
+  {
+   "slug": "cpic-uscpi-nov-yoy-2026-12-10-gt3pt5pct",
+   "title": "Above 3.5%",
+   "event": "uscpi-nov-yoy-2026-12-10",
+   "event_title": "CPI YoY in November",
+   "ends": "2026-12-11T04:59:00Z",
+   "series": "uscpi",
+   "bid": 0.9,
+   "ask": 0.91,
+   "price": 0.9
+  },
+  {
+   "slug": "ushrewc-ushr-la-06-2026-11-03-rep",
    "title": "Republican Party",
-   "event": "ushr-la-05-2026-11-03",
-   "event_title": "LA-05 House Election Winner",
+   "event": "ushr-la-06-2026-11-03",
+   "event_title": "LA-06 House Election Winner",
    "ends": "2026-12-13T04:59:00Z",
    "series": "ushr",
+   "bid": 0.96,
+   "ask": 0.97,
+   "price": 0.96
+  },
+  {
+   "slug": "aimrc-company1-wk-2026-12-14-google",
+   "title": "Google",
+   "event": "company1-wk-2026-12-14",
+   "event_title": "Top AI Company this week",
+   "ends": "2026-12-14T17:00:00Z",
+   "series": "company1",
    "bid": 0.97,
-   "ask": null,
+   "ask": 0.98,
    "price": 0.97
   }
  ],
