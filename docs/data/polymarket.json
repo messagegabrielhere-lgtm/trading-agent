@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-19T15:24:54Z",
-   "text": "Scanned 18 events ending within 14 days (117 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-19T16:19:12Z",
    "text": "Scanned 18 events ending within 14 days (117 price checks); 3 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-06T18:00:25Z",
    "text": "Scanned 70 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-07T00:19:18Z",
+   "text": "Scanned 74 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,18 +978,18 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-06T18:00:25Z",
+ "updated": "2026-12-07T00:19:18Z",
  "candidates": [
   {
-   "slug": "tac-globes-nom-dir-2026-12-07-marmcd",
-   "title": "Martin McDonagh  Wild Horse Nine",
+   "slug": "tac-globes-nom-dir-2026-12-07-chrnol",
+   "title": "Christopher Nolan  The Odyssey",
    "event": "globes-nom-dir-2026-12-07",
    "event_title": "Golden Globe Nominees: Best Director",
    "ends": "2026-12-08T04:59:00Z",
    "series": "globes",
-   "bid": 0.95,
-   "ask": 0.99,
-   "price": 0.96
+   "bid": 0.97,
+   "ask": null,
+   "price": 0.97
   },
   {
    "slug": "rdc-usfed-fomc-2026-12-09-hike25",
@@ -1003,14 +1003,14 @@
    "price": 0.96
   },
   {
-   "slug": "ushrewc-ushr-la-05-2026-11-03-rep",
+   "slug": "ushrewc-ushr-la-06-2026-11-03-rep",
    "title": "Republican Party",
-   "event": "ushr-la-05-2026-11-03",
-   "event_title": "LA-05 House Election Winner",
+   "event": "ushr-la-06-2026-11-03",
+   "event_title": "LA-06 House Election Winner",
    "ends": "2026-12-13T04:59:00Z",
    "series": "ushr",
    "bid": 0.97,
-   "ask": null,
+   "ask": 0.98,
    "price": 0.97
   }
  ],
