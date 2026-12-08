@@ -77,14 +77,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-05T18:50:41+00:00",
-   "text": "BTC $75,978 is above its 200-day average $73,192. Bot holds $229.42 vs $250.00 target. No trade."
-  },
-  {
-   "time": "2026-11-05T18:50:41+00:00",
-   "text": "ETH $2,247 is above its 200-day average $2,157. Bot holds $231.45 vs $250.00 target. No trade."
-  },
-  {
    "time": "2026-11-06T00:20:50+00:00",
    "text": "BTC $76,072 is above its 200-day average $73,192. Bot holds $229.70 vs $250.00 target. No trade."
   },
@@ -875,6 +867,14 @@
   {
    "time": "2026-12-07T21:58:48+00:00",
    "text": "ETH $1,451 is below its 200-day average $2,075. Bot holds $0.00 vs $0.00 target. No trade."
+  },
+  {
+   "time": "2026-12-08T07:49:26+00:00",
+   "text": "BTC $47,563 is below its 200-day average $70,412. Bot holds $0.00 vs $0.00 target. No trade."
+  },
+  {
+   "time": "2026-12-08T07:49:26+00:00",
+   "text": "ETH $1,440 is below its 200-day average $2,071. Bot holds $0.00 vs $0.00 target. No trade."
   }
  ],
  "mode": "dry_run",
@@ -889,19 +889,19 @@
  },
  "signals": {
   "BTC": {
-   "close": 47671.0,
-   "sma": 70552.87,
+   "close": 47563.08,
+   "sma": 70411.91,
    "above": false
   },
   "ETH": {
-   "close": 1450.59,
-   "sma": 2074.55,
+   "close": 1440.18,
+   "sma": 2071.38,
    "above": false
   }
  },
  "backtest": {
   "from": "2018-05-27",
-  "to": "2026-12-06",
+  "to": "2026-12-07",
   "dates": [
    "2018-05-27",
    "2018-06-03",
@@ -1348,7 +1348,8 @@
    "2026-11-15",
    "2026-11-22",
    "2026-11-29",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "trend": [
    1.0,
@@ -1793,6 +1794,7 @@
    19.0435,
    18.3543,
    17.6608,
+   17.203,
    17.203,
    17.203,
    17.203,
@@ -2244,22 +2246,23 @@
    7.0686,
    6.6565,
    6.4764,
-   5.4182
+   5.3871,
+   5.3926
   ],
   "stats": {
    "trend": {
-    "cagr": 0.3957,
-    "vol": 0.456,
-    "sharpe": 0.9613,
+    "cagr": 0.3955,
+    "vol": 0.4559,
+    "sharpe": 0.9611,
     "max_drawdown": -0.5935,
     "total_multiple": 17.203
    },
    "hold": {
-    "cagr": 0.219,
-    "vol": 0.6768,
-    "sharpe": 0.6369,
+    "cagr": 0.2182,
+    "vol": 0.6767,
+    "sharpe": 0.636,
     "max_drawdown": -0.7631,
-    "total_multiple": 5.4182
+    "total_multiple": 5.3926
    }
   }
  },
@@ -2269,5 +2272,5 @@
  },
  "book": "sim_qty",
  "bot_value_usd": 0.0,
- "updated": "2026-12-07T21:58:48+00:00"
+ "updated": "2026-12-08T07:49:26+00:00"
 }
