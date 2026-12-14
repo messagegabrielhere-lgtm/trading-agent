@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-20T00:57:09Z",
-   "text": "Scanned 19 events ending within 14 days (119 price checks); 4 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-20T01:48:46Z",
    "text": "Scanned 19 events ending within 14 days (119 price checks); 4 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-13T15:10:39Z",
    "text": "Scanned 33 events ending within 14 days (150 price checks); 2 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-14T05:49:05Z",
+   "text": "Scanned 33 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,19 +978,8 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-13T15:10:39Z",
+ "updated": "2026-12-14T05:49:05Z",
  "candidates": [
-  {
-   "slug": "aimrc-company1-wk-2026-12-14-google",
-   "title": "Google",
-   "event": "company1-wk-2026-12-14",
-   "event_title": "Top AI Company this week",
-   "ends": "2026-12-14T17:00:00Z",
-   "series": "company1",
-   "bid": 0.97,
-   "ask": 0.98,
-   "price": 0.97
-  },
   {
    "slug": "rotc-t-geomic-2026-12-14-gte75",
    "title": "75+",
