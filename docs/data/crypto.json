@@ -77,14 +77,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-08T09:37:49+00:00",
-   "text": "BTC $75,805 is above its 200-day average $73,176. Bot holds $228.89 vs $250.00 target. No trade."
-  },
-  {
-   "time": "2026-11-08T09:37:49+00:00",
-   "text": "ETH $2,234 is above its 200-day average $2,155. Bot holds $230.15 vs $250.00 target. No trade."
-  },
-  {
    "time": "2026-11-08T16:28:53+00:00",
    "text": "BTC $75,969 is above its 200-day average $73,177. Bot holds $229.39 vs $250.00 target. No trade."
   },
@@ -875,6 +867,14 @@
   {
    "time": "2026-12-14T05:49:06+00:00",
    "text": "ETH $1,473 is below its 200-day average $2,056. Bot holds $0.00 vs $0.00 target. No trade."
+  },
+  {
+   "time": "2026-12-14T23:38:17+00:00",
+   "text": "BTC $45,668 is below its 200-day average $69,563. Bot holds $0.00 vs $0.00 target. No trade."
+  },
+  {
+   "time": "2026-12-14T23:38:17+00:00",
+   "text": "ETH $1,384 is below its 200-day average $2,053. Bot holds $0.00 vs $0.00 target. No trade."
   }
  ],
  "mode": "dry_run",
@@ -889,13 +889,13 @@
  },
  "signals": {
   "BTC": {
-   "close": 47328.31,
-   "sma": 69700.85,
+   "close": 45667.74,
+   "sma": 69562.79,
    "above": false
   },
   "ETH": {
-   "close": 1473.27,
-   "sma": 2055.92,
+   "close": 1383.93,
+   "sma": 2052.79,
    "above": false
   }
  },
@@ -2247,22 +2247,22 @@
    6.6565,
    6.4764,
    5.3871,
-   5.4417
+   5.1809
   ],
   "stats": {
    "trend": {
-    "cagr": 0.3948,
-    "vol": 0.4556,
-    "sharpe": 0.9603,
+    "cagr": 0.3946,
+    "vol": 0.4555,
+    "sharpe": 0.9602,
     "max_drawdown": -0.5935,
     "total_multiple": 17.203
    },
    "hold": {
-    "cagr": 0.2191,
-    "vol": 0.6767,
-    "sharpe": 0.637,
+    "cagr": 0.2121,
+    "vol": 0.6768,
+    "sharpe": 0.6285,
     "max_drawdown": -0.7631,
-    "total_multiple": 5.4417
+    "total_multiple": 5.1809
    }
   }
  },
@@ -2272,5 +2272,5 @@
  },
  "book": "sim_qty",
  "bot_value_usd": 0.0,
- "updated": "2026-12-14T05:49:06+00:00"
+ "updated": "2026-12-14T23:38:17+00:00"
 }
