@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-20T03:52:02Z",
-   "text": "Scanned 19 events ending within 14 days (119 price checks); 4 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-20T04:45:02Z",
    "text": "Scanned 19 events ending within 14 days (119 price checks); 4 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-16T08:10:33Z",
    "text": "Scanned 24 events ending within 14 days (150 price checks); 4 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-16T19:04:09Z",
+   "text": "Scanned 24 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,28 +978,17 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-16T08:10:33Z",
+ "updated": "2026-12-16T19:04:09Z",
  "candidates": [
   {
-   "slug": "kpic-mu-q1dram-2026-12-17-above-44b",
-   "title": "Above $44 Billion",
-   "event": "mu-q1dram-2026-12-17-above",
-   "event_title": "Micron Q1 FY2027 DRAM Revenue?",
+   "slug": "kpic-mu-q1eps-2026-12-17-above-39pt37",
+   "title": "Non-GAAP EPS Above $39.37",
+   "event": "mu-q1eps-2026-12-17-above",
+   "event_title": "Will Micron (MU) beat Q1 FY2027 quarterly earnings?",
    "ends": "2026-12-18T04:59:00Z",
    "series": "mu",
-   "bid": 0.91,
-   "ask": 0.96,
-   "price": 0.92
-  },
-  {
-   "slug": "prdc-dis-avengersdoomsday-2026-12-18",
-   "title": "December 18, 2026",
-   "event": "dis-avengersdoomsday",
-   "event_title": "Avengers: Doomsday Released By...?",
-   "ends": "2026-12-19T04:59:00Z",
-   "series": "dis",
    "bid": 0.96,
-   "ask": null,
+   "ask": 0.97,
    "price": 0.96
   },
   {
@@ -1009,9 +998,9 @@
    "event_title": "Top AI Company this week",
    "ends": "2026-12-21T17:00:00Z",
    "series": "company1",
-   "bid": 0.94,
-   "ask": 0.95,
-   "price": 0.94
+   "bid": 0.93,
+   "ask": 0.94,
+   "price": 0.93
   },
   {
    "slug": "rotc-t-dune3-2026-12-21-gte75",
@@ -1020,9 +1009,9 @@
    "event_title": "Dune: Part Three Rotten Tomatoes Score?",
    "ends": "2026-12-22T04:59:00Z",
    "series": "t",
-   "bid": 0.9,
-   "ask": 0.91,
-   "price": 0.9
+   "bid": 0.91,
+   "ask": 0.93,
+   "price": 0.92
   }
  ],
  "exposure": {
