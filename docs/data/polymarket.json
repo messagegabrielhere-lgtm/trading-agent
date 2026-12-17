@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-20T05:18:55Z",
-   "text": "Scanned 20 events ending within 14 days (120 price checks); 4 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-20T06:16:37Z",
    "text": "Scanned 20 events ending within 14 days (120 price checks); 4 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-17T01:04:33Z",
    "text": "Scanned 24 events ending within 14 days (150 price checks); 3 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-17T07:22:19Z",
+   "text": "Scanned 32 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,30 +978,8 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-17T01:04:33Z",
+ "updated": "2026-12-17T07:22:19Z",
  "candidates": [
-  {
-   "slug": "kpic-mu-q1eps-2026-12-17-above-39pt37",
-   "title": "Non-GAAP EPS Above $39.37",
-   "event": "mu-q1eps-2026-12-17-above",
-   "event_title": "Will Micron (MU) beat Q1 FY2027 quarterly earnings?",
-   "ends": "2026-12-18T04:59:00Z",
-   "series": "mu",
-   "bid": 0.93,
-   "ask": 0.94,
-   "price": 0.93
-  },
-  {
-   "slug": "aimrc-company1-wk-2026-12-21-openai",
-   "title": "OpenAI",
-   "event": "company1-wk-2026-12-21",
-   "event_title": "Top AI Company this week",
-   "ends": "2026-12-21T17:00:00Z",
-   "series": "company1",
-   "bid": 0.92,
-   "ask": 0.93,
-   "price": 0.92
-  },
   {
    "slug": "rotc-t-avedoo-2026-12-21-gte35",
    "title": "35+",
