@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-20T06:57:53Z",
-   "text": "Scanned 20 events ending within 14 days (120 price checks); 4 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-20T07:54:06Z",
    "text": "Scanned 20 events ending within 14 days (120 price checks); 4 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-17T14:47:26Z",
    "text": "Scanned 32 events ending within 14 days (150 price checks); 2 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-17T19:29:18Z",
+   "text": "Scanned 53 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,29 +978,18 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-17T14:47:26Z",
+ "updated": "2026-12-17T19:29:18Z",
  "candidates": [
   {
-   "slug": "prdc-dis-avengersdoomsday-2026-12-18",
-   "title": "December 18, 2026",
-   "event": "dis-avengersdoomsday",
-   "event_title": "Avengers: Doomsday Released By...?",
-   "ends": "2026-12-19T04:59:00Z",
-   "series": "dis",
-   "bid": 0.93,
-   "ask": null,
-   "price": 0.93
-  },
-  {
-   "slug": "rotc-t-dune3-2026-12-21-gte75",
-   "title": "75+",
-   "event": "t-dune3-2026-12-21",
-   "event_title": "Dune: Part Three Rotten Tomatoes Score?",
+   "slug": "rotc-t-avedoo-2026-12-21-gte35",
+   "title": "35+",
+   "event": "t-avedoo-2026-12-21",
+   "event_title": "Avengers: Doomsday Rotten Tomatoes Score?",
    "ends": "2026-12-22T04:59:00Z",
    "series": "t",
-   "bid": 0.94,
-   "ask": 0.95,
-   "price": 0.94
+   "bid": 0.97,
+   "ask": null,
+   "price": 0.97
   }
  ],
  "exposure": {
