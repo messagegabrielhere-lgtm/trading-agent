@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-20T14:24:49Z",
-   "text": "Scanned 20 events ending within 14 days (120 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-20T18:51:26Z",
    "text": "Scanned 20 events ending within 14 days (120 price checks); 3 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-18T02:23:07Z",
    "text": "Scanned 49 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-18T08:55:15Z",
+   "text": "Scanned 122 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,18 +978,18 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-18T02:23:07Z",
+ "updated": "2026-12-18T08:55:15Z",
  "candidates": [
   {
-   "slug": "rotc-t-dune3-2026-12-21-gte75",
-   "title": "75+",
-   "event": "t-dune3-2026-12-21",
-   "event_title": "Dune: Part Three Rotten Tomatoes Score?",
-   "ends": "2026-12-22T04:59:00Z",
-   "series": "t",
-   "bid": 0.93,
-   "ask": 0.95,
-   "price": 0.93
+   "slug": "pintc-meet-trump-2026-12-31-gadeis",
+   "title": "Gadi Eisenkot",
+   "event": "meet-trump-2026-12-31",
+   "event_title": "Who will Trump meet with by the end of 2026?",
+   "ends": "2027-01-01T04:59:00Z",
+   "series": "meet",
+   "bid": 0.96,
+   "ask": 0.97,
+   "price": 0.96
   }
  ],
  "exposure": {
