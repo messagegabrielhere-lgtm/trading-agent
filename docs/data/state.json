@@ -252,6 +252,16 @@
    "date": "2026-12-15",
    "equity": 7315.7,
    "benchmark": 8859.4
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 7285.54,
+   "benchmark": 8956.92
+  },
+  {
+   "date": "2026-12-17",
+   "equity": 7236.33,
+   "benchmark": 9252.72
   }
  ],
  "trades": [
@@ -713,6 +723,22 @@
    "targets": {
     "IEF": 1.0
    }
+  },
+  {
+   "date": "2026-12-16",
+   "action": "hold",
+   "reason": "QQQ 638.94 vs 200-day average 685.70: risk off, hold IEF.",
+   "targets": {
+    "IEF": 1.0
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "action": "hold",
+   "reason": "QQQ 667.39 vs 200-day average 686.00: risk off, hold IEF.",
+   "targets": {
+    "IEF": 1.0
+   }
   }
  ],
  "tickets": {
@@ -734,13 +760,13 @@
    }
   ]
  },
- "last_date": "2026-12-15",
+ "last_date": "2026-12-17",
  "holdings": [
   {
    "symbol": "IEF",
    "qty": 79.3718,
-   "price": 92.17,
-   "value": 7315.7,
+   "price": 91.17,
+   "value": 7236.33,
    "weight": 1.0
   }
  ],
@@ -748,29 +774,29 @@
  "benchmark": "SPY",
  "goal_multiple": 10,
  "goal_days": 365,
- "updated": "2026-12-17T01:51:46+00:00",
+ "updated": "2026-12-18T00:52:39+00:00",
  "targets": {
   "IEF": 1.0
  },
  "prices": {
-  "BIL": 91.53,
-  "BND": 71.55,
-  "DBC": 28.4,
-  "EEM": 54.79,
-  "EFA": 95.82,
-  "EWJ": 85.0,
-  "GLD": 339.13,
-  "HYG": 76.07,
-  "IEF": 92.17,
-  "IWM": 256.57,
-  "LQD": 104.07,
-  "QLD": 66.07,
-  "QQQ": 626.53,
-  "SHY": 81.5,
-  "SPY": 688.57,
-  "TLT": 82.33,
-  "VGK": 82.53,
-  "VNQ": 94.62,
-  "VWO": 51.87
+  "BIL": 91.54,
+  "BND": 70.79,
+  "DBC": 29.19,
+  "EEM": 57.53,
+  "EFA": 97.34,
+  "EWJ": 88.37,
+  "GLD": 339.19,
+  "HYG": 76.26,
+  "IEF": 91.17,
+  "IWM": 264.92,
+  "LQD": 103.45,
+  "QLD": 74.78,
+  "QQQ": 667.39,
+  "SHY": 81.36,
+  "SPY": 719.14,
+  "TLT": 80.58,
+  "VGK": 83.36,
+  "VNQ": 95.91,
+  "VWO": 53.9
  }
 }
