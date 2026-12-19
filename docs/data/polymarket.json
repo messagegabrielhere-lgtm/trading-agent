@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-21T01:02:40Z",
-   "text": "Scanned 19 events ending within 14 days (120 price checks); 3 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-21T06:09:16Z",
    "text": "Scanned 293 events ending within 14 days (150 price checks); 7 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-18T20:40:09Z",
    "text": "Scanned 120 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-19T00:03:21Z",
+   "text": "Scanned 120 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,7 +978,7 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-18T20:40:09Z",
+ "updated": "2026-12-19T00:03:21Z",
  "candidates": [
   {
    "slug": "pintc-meet-trump-2026-12-31-gadeis",
@@ -987,9 +987,9 @@
    "event_title": "Who will Trump meet with by the end of 2026?",
    "ends": "2027-01-01T04:59:00Z",
    "series": "meet",
-   "bid": 0.96,
-   "ask": 0.97,
-   "price": 0.96
+   "bid": 0.97,
+   "ask": 0.98,
+   "price": 0.97
   }
  ],
  "exposure": {
