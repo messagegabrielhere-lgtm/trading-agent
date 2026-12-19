@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-21T17:17:26Z",
-   "text": "Scanned 293 events ending within 14 days (150 price checks); 7 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-21T20:47:12Z",
    "text": "Scanned 293 events ending within 14 days (150 price checks); 6 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-19T10:52:56Z",
    "text": "Scanned 123 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-19T16:02:35Z",
+   "text": "Scanned 123 events ending within 14 days (150 price checks); 2 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,7 +978,7 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-19T10:52:56Z",
+ "updated": "2026-12-19T16:02:35Z",
  "candidates": [
   {
    "slug": "pintc-meet-trump-2026-12-31-gadeis",
@@ -990,6 +990,17 @@
    "bid": 0.97,
    "ask": 0.98,
    "price": 0.97
+  },
+  {
+   "slug": "stsc-bab-el-mandeb-clsd-2027-03-31",
+   "title": "By March 31, 2027",
+   "event": "bab-el-mandeb-clsd",
+   "event_title": "Bab el-Mandeb Strait Effectively Closed?",
+   "ends": "2027-01-01T04:59:00Z",
+   "series": "bab",
+   "bid": 0.95,
+   "ask": 0.96,
+   "price": 0.95
   }
  ],
  "exposure": {
