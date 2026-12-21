@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-23T00:19:51Z",
-   "text": "Scanned 293 events ending within 14 days (150 price checks); 7 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-23T04:59:10Z",
    "text": "Scanned 293 events ending within 14 days (150 price checks); 7 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-20T22:29:10Z",
    "text": "Scanned 127 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-21T01:43:01Z",
+   "text": "Scanned 129 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,7 +978,7 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-20T22:29:10Z",
+ "updated": "2026-12-21T01:43:01Z",
  "candidates": [
   {
    "slug": "pintc-meet-trump-2026-12-31-gadeis",
