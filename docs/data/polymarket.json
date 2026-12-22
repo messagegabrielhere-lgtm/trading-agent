@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-23T15:11:11Z",
-   "text": "Scanned 293 events ending within 14 days (150 price checks); 7 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-23T19:20:06Z",
    "text": "Scanned 293 events ending within 14 days (150 price checks); 7 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-21T18:02:21Z",
    "text": "Scanned 157 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-22T00:37:56Z",
+   "text": "Scanned 154 events ending within 14 days (150 price checks); 0 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,20 +978,8 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-21T18:02:21Z",
- "candidates": [
-  {
-   "slug": "pintc-meet-trump-2026-12-31-gadeis",
-   "title": "Gadi Eisenkot",
-   "event": "meet-trump-2026-12-31",
-   "event_title": "Who will Trump meet with by the end of 2026?",
-   "ends": "2027-01-01T04:59:00Z",
-   "series": "meet",
-   "bid": 0.97,
-   "ask": 0.98,
-   "price": 0.97
-  }
- ],
+ "updated": "2026-12-22T00:37:56Z",
+ "candidates": [],
  "exposure": {
   "used_usd": 0,
   "limit_usd": 200,
