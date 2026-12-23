@@ -77,14 +77,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-16T20:01:05+00:00",
-   "text": "BTC $64,990 is below its 200-day average $72,865. Bot holds $0.00 vs $0.00 target. No trade."
-  },
-  {
-   "time": "2026-11-16T20:01:05+00:00",
-   "text": "ETH $1,822 is below its 200-day average $2,140. Bot holds $0.00 vs $0.00 target. No trade."
-  },
-  {
    "time": "2026-11-17T03:04:27+00:00",
    "text": "BTC $64,454 is below its 200-day average $72,863. Bot holds $0.00 vs $0.00 target. No trade."
   },
@@ -875,6 +867,14 @@
   {
    "time": "2026-12-22T21:00:01+00:00",
    "text": "ETH $1,523 is below its 200-day average $2,036. Bot holds $0.00 vs $0.00 target. No trade."
+  },
+  {
+   "time": "2026-12-23T01:28:50+00:00",
+   "text": "BTC $47,267 is below its 200-day average $68,648. Bot holds $0.00 vs $0.00 target. No trade."
+  },
+  {
+   "time": "2026-12-23T01:28:50+00:00",
+   "text": "ETH $1,522 is below its 200-day average $2,036. Bot holds $0.00 vs $0.00 target. No trade."
   }
  ],
  "mode": "dry_run",
@@ -889,19 +889,19 @@
  },
  "signals": {
   "BTC": {
-   "close": 46996.02,
-   "sma": 68646.25,
+   "close": 47267.14,
+   "sma": 68647.6,
    "above": false
   },
   "ETH": {
-   "close": 1522.77,
-   "sma": 2036.49,
+   "close": 1521.58,
+   "sma": 2036.48,
    "above": false
   }
  },
  "backtest": {
   "from": "2018-05-27",
-  "to": "2026-12-21",
+  "to": "2026-12-22",
   "dates": [
    "2018-05-27",
    "2018-06-03",
@@ -1351,7 +1351,7 @@
    "2026-12-06",
    "2026-12-13",
    "2026-12-20",
-   "2026-12-21"
+   "2026-12-22"
   ],
   "trend": [
    1.0,
@@ -2253,7 +2253,7 @@
    5.3871,
    5.1816,
    5.33,
-   5.5157
+   5.5296
   ],
   "stats": {
    "trend": {
@@ -2264,11 +2264,11 @@
     "total_multiple": 17.203
    },
    "hold": {
-    "cagr": 0.2203,
-    "vol": 0.6765,
-    "sharpe": 0.6385,
+    "cagr": 0.2207,
+    "vol": 0.6766,
+    "sharpe": 0.6389,
     "max_drawdown": -0.7631,
-    "total_multiple": 5.5157
+    "total_multiple": 5.5296
    }
   }
  },
@@ -2278,5 +2278,5 @@
  },
  "book": "sim_qty",
  "bot_value_usd": 0.0,
- "updated": "2026-12-22T21:00:01+00:00"
+ "updated": "2026-12-23T01:28:50+00:00"
 }
