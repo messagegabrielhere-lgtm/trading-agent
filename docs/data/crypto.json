@@ -77,14 +77,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-19T18:49:38+00:00",
-   "text": "BTC $62,882 is below its 200-day average $72,642. Bot holds $0.00 vs $0.00 target. No trade."
-  },
-  {
-   "time": "2026-11-19T18:49:38+00:00",
-   "text": "ETH $1,778 is below its 200-day average $2,133. Bot holds $0.00 vs $0.00 target. No trade."
-  },
-  {
    "time": "2026-11-20T01:06:21+00:00",
    "text": "BTC $62,076 is below its 200-day average $72,638. Bot holds $0.00 vs $0.00 target. No trade."
   },
@@ -875,6 +867,14 @@
   {
    "time": "2026-12-25T01:56:51+00:00",
    "text": "ETH $1,569 is below its 200-day average $2,036. Bot holds $0.00 vs $0.00 target. No trade."
+  },
+  {
+   "time": "2026-12-25T09:06:50+00:00",
+   "text": "BTC $49,946 is below its 200-day average $68,446. Bot holds $0.00 vs $0.00 target. No trade."
+  },
+  {
+   "time": "2026-12-25T09:06:50+00:00",
+   "text": "ETH $1,592 is below its 200-day average $2,035. Bot holds $0.00 vs $0.00 target. No trade."
   }
  ],
  "mode": "dry_run",
@@ -889,13 +889,13 @@
  },
  "signals": {
   "BTC": {
-   "close": 49505.64,
-   "sma": 68513.17,
+   "close": 49945.73,
+   "sma": 68445.86,
    "above": false
   },
   "ETH": {
-   "close": 1568.6,
-   "sma": 2035.79,
+   "close": 1592.03,
+   "sma": 2035.26,
    "above": false
   }
  },
@@ -2253,22 +2253,22 @@
    5.3871,
    5.1816,
    5.33,
-   5.7462
+   5.8146
   ],
   "stats": {
    "trend": {
-    "cagr": 0.3931,
-    "vol": 0.4548,
-    "sharpe": 0.9587,
+    "cagr": 0.393,
+    "vol": 0.4547,
+    "sharpe": 0.9585,
     "max_drawdown": -0.5935,
     "total_multiple": 17.203
    },
    "hold": {
-    "cagr": 0.226,
-    "vol": 0.6766,
-    "sharpe": 0.6454,
+    "cagr": 0.2276,
+    "vol": 0.6765,
+    "sharpe": 0.6473,
     "max_drawdown": -0.7631,
-    "total_multiple": 5.7462
+    "total_multiple": 5.8146
    }
   }
  },
@@ -2278,5 +2278,5 @@
  },
  "book": "sim_qty",
  "bot_value_usd": 0.0,
- "updated": "2026-12-25T01:56:51+00:00"
+ "updated": "2026-12-25T09:06:50+00:00"
 }

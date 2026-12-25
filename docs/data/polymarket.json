@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-25T14:32:09Z",
-   "text": "Scanned 290 events ending within 14 days (150 price checks); 5 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-25T18:01:15Z",
    "text": "Scanned 290 events ending within 14 days (150 price checks); 7 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-25T01:56:50Z",
    "text": "Scanned 180 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-25T09:06:49Z",
+   "text": "Scanned 180 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,7 +978,7 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-25T01:56:50Z",
+ "updated": "2026-12-25T09:06:49Z",
  "candidates": [
   {
    "slug": "aimrc-company1-2026-12-31-openai",
