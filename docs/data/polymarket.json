@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-26T07:55:07Z",
-   "text": "Scanned 289 events ending within 14 days (150 price checks); 7 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-26T15:19:10Z",
    "text": "Scanned 289 events ending within 14 days (150 price checks); 7 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-26T08:45:36Z",
    "text": "Scanned 181 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-26T15:25:38Z",
+   "text": "Scanned 181 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,7 +978,7 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-26T08:45:36Z",
+ "updated": "2026-12-26T15:25:38Z",
  "candidates": [
   {
    "slug": "aimrc-company1-2026-12-31-openai",
@@ -987,9 +987,9 @@
    "event_title": "Which Company Has #1 AI Model end of 2026?",
    "ends": "2027-01-01T04:59:00Z",
    "series": "company1",
-   "bid": 0.91,
-   "ask": 0.92,
-   "price": 0.91
+   "bid": 0.92,
+   "ask": 0.93,
+   "price": 0.92
   }
  ],
  "exposure": {
