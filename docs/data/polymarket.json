@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-28T17:34:25Z",
-   "text": "Scanned 290 events ending within 14 days (150 price checks); 6 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-28T22:04:57Z",
    "text": "Scanned 290 events ending within 14 days (150 price checks); 6 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-29T03:38:58Z",
    "text": "Stopped: PermissionDeniedError: HTTP 403 (an HTML error page)"
+  },
+  {
+   "time": "2026-12-29T11:51:43Z",
+   "text": "Scanned 49 events ending within 14 days (150 price checks); 0 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,7 +978,7 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-29T03:38:58Z",
+ "updated": "2026-12-29T11:51:43Z",
  "candidates": [],
  "exposure": {
   "used_usd": 0,
