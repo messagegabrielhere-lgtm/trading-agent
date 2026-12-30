@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-29T08:35:04Z",
-   "text": "Scanned 292 events ending within 14 days (150 price checks); 7 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-29T15:42:36Z",
    "text": "Scanned 292 events ending within 14 days (150 price checks); 4 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-30T01:29:05Z",
    "text": "Scanned 49 events ending within 14 days (150 price checks); 0 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2026-12-30T08:48:05Z",
+   "text": "Scanned 49 events ending within 14 days (150 price checks); 2 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,8 +978,31 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-30T01:29:05Z",
- "candidates": [],
+ "updated": "2026-12-30T08:48:05Z",
+ "candidates": [
+  {
+   "slug": "aimrc-company1-2026-12-31-openai",
+   "title": "OpenAI",
+   "event": "company1-2026-12-31",
+   "event_title": "Which Company Has #1 AI Model end of 2026?",
+   "ends": "2027-01-01T04:59:00Z",
+   "series": "company1",
+   "bid": 0.9,
+   "ask": 0.91,
+   "price": 0.9
+  },
+  {
+   "slug": "aimrc-code1-2026-12-31-openai",
+   "title": "OpenAI",
+   "event": "code1-2026-12-31",
+   "event_title": "Which Company Has #1 AI Coding Model end of 2026?",
+   "ends": "2027-01-01T04:59:00Z",
+   "series": "code1",
+   "bid": 0.91,
+   "ask": 0.98,
+   "price": 0.92
+  }
+ ],
  "exposure": {
   "used_usd": 0,
   "limit_usd": 200,
