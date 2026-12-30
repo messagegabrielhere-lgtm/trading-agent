@@ -775,10 +775,14 @@
   {
    "time": "2026-12-29T20:39:26+00:00",
    "text": "Trading is halted after a drawdown. Set \"halted\" to false in docs/data/broker.json to resume."
+  },
+  {
+   "time": "2026-12-30T01:39:07+00:00",
+   "text": "Trading is halted after a drawdown. Set \"halted\" to false in docs/data/broker.json to resume."
   }
  ],
  "connected": true,
- "updated": "2026-12-29T20:39:26+00:00",
+ "updated": "2026-12-30T01:39:07+00:00",
  "account": {
   "equity": 74974.83,
   "cash": 74974.83,
@@ -1005,6 +1009,10 @@
   },
   {
    "date": "2026-12-29",
+   "equity": 74974.83
+  },
+  {
+   "date": "2026-12-30",
    "equity": 74974.83
   }
  ]
