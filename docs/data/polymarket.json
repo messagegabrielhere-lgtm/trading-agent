@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-30T19:00:19Z",
-   "text": "Scanned 292 events ending within 14 days (150 price checks); 5 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-10-30T23:07:14Z",
    "text": "Scanned 292 events ending within 14 days (150 price checks); 5 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2026-12-31T18:50:23Z",
    "text": "Scanned 49 events ending within 14 days (150 price checks); 0 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2027-01-01T00:05:10Z",
+   "text": "Scanned 49 events ending within 14 days (150 price checks); 0 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,7 +978,7 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2026-12-31T18:50:23Z",
+ "updated": "2027-01-01T00:05:10Z",
  "candidates": [],
  "exposure": {
   "used_usd": 0,
