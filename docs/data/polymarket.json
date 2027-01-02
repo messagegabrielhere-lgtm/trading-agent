@@ -163,10 +163,6 @@
  ],
  "log": [
   {
-   "time": "2026-10-31T22:59:39Z",
-   "text": "Scanned 292 events ending within 14 days (150 price checks); 4 qualify; 0 order(s) simulated."
-  },
-  {
    "time": "2026-11-01T02:19:34Z",
    "text": "Scanned 294 events ending within 14 days (150 price checks); 4 qualify; 0 order(s) simulated."
   },
@@ -961,6 +957,10 @@
   {
    "time": "2027-01-02T10:23:54Z",
    "text": "Scanned 68 events ending within 14 days (150 price checks); 1 qualify; 0 order(s) simulated."
+  },
+  {
+   "time": "2027-01-02T17:15:35Z",
+   "text": "Scanned 68 events ending within 14 days (150 price checks); 2 qualify; 0 order(s) simulated."
   }
  ],
  "mode": "dry_run",
@@ -978,8 +978,19 @@
   "pnl_usd": 14.22,
   "staked_usd": 245.78
  },
- "updated": "2027-01-02T10:23:54Z",
+ "updated": "2027-01-02T17:15:35Z",
  "candidates": [
+  {
+   "slug": "patc-nfl-kc-2027-01-10-taysw-gte6",
+   "title": "6+ Games",
+   "event": "nfl-kc-2027-01-10-taysw",
+   "event_title": "Taylor Swift Number of Chiefs Games Attended",
+   "ends": "2027-01-11T04:59:00Z",
+   "series": "nfl",
+   "bid": 0.92,
+   "ask": 0.96,
+   "price": 0.93
+  },
   {
    "slug": "tac-globes-actremc-2027-01-10-julmoo",
    "title": "Julianne Moore  The Debut",
